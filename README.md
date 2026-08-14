@@ -2,7 +2,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 ### Installation
 ```
-Git clone https://github.com/soumojitsamabbar71360-ship-it/resolveit-frontend-soumojit.git
+git clone https://github.com/soumojitsamabbar71360-ship-it/resolveit-frontend-soumojit.git
 ```
 ```
 npm install
